@@ -1,0 +1,23 @@
+{
+  "name": "effect-backend-scaffold",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/main.js",
+    "dev": "tsx src/main.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "ai": "^3.4.33",
+    "@anthropic-ai/sdk": "^0.23.0",
+    "@google/generative-ai": "^0.15.0",
+    "effect": "^3.18.4",
+    "openai": "^4.104.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
